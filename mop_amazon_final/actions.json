@@ -1,0 +1,44 @@
+[
+  {
+    "step_id": 1,
+    "tag": "A",
+    "text": "New deals drop daily Up to 50% off gift-worthy tech",
+    "timestamp": "190050",
+    "screenshot_file": "images/step_01_190050.png"
+  },
+  {
+    "step_id": 2,
+    "tag": "INPUT",
+    "text": "Search Amazon",
+    "timestamp": "190110",
+    "screenshot_file": "images/step_02_190110.png"
+  },
+  {
+    "step_id": 3,
+    "tag": "A",
+    "text": "Element",
+    "timestamp": "190126",
+    "screenshot_file": "images/step_03_190126.png"
+  },
+  {
+    "step_id": 4,
+    "tag": "INPUT",
+    "text": "Add to Shopping Cart",
+    "timestamp": "190137",
+    "screenshot_file": "images/step_04_190137.png"
+  },
+  {
+    "step_id": 5,
+    "tag": "INPUT",
+    "text": "Element",
+    "timestamp": "190142",
+    "screenshot_file": "images/step_05_190142.png"
+  },
+  {
+    "step_id": 6,
+    "tag": "A",
+    "text": "Element",
+    "timestamp": "190146",
+    "screenshot_file": "images/step_06_190146.png"
+  }
+]
